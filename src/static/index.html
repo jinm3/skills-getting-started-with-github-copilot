@@ -4,17 +4,26 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mergington High School Activities</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=20260611c" />
   </head>
   <body>
-    <header>
-      <h1>Mergington High School</h1>
-      <h2>Extracurricular Activities</h2>
+    <header class="college-masthead">
+      <img src="college-seal.svg" alt="Mergington College seal" class="college-seal" />
+      <div class="masthead-copy">
+        <p class="masthead-kicker">Office of Student Life</p>
+        <h1>Mergington College</h1>
+        <h2>Extracurricular Activities and Societies</h2>
+        <p class="masthead-meta">Established 1894 | Academic Excellence, Community, Leadership</p>
+      </div>
     </header>
 
     <main>
       <section id="activities-container">
         <h3>Available Activities</h3>
+        <div id="activities-refresh-indicator" class="refresh-indicator hidden" role="status" aria-live="polite">
+          <span class="spinner" aria-hidden="true"></span>
+          <span>Updating activities...</span>
+        </div>
         <div id="activities-list">
           <!-- Activities will be loaded here -->
           <p>Loading activities...</p>
@@ -45,6 +54,6 @@
       <p>&copy; 2023 Mergington High School</p>
     </footer>
 
-    <script src="app.js"></script>
+    <script src="app.js?v=20260611c"></script>
   </body>
 </html>

@@ -1,0 +1,20 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="sealTitle sealDesc">
+  <title id="sealTitle">Mergington College Seal</title>
+  <desc id="sealDesc">A formal college seal with book and laurel motif.</desc>
+  <circle cx="60" cy="60" r="56" fill="#0b1f4d" />
+  <circle cx="60" cy="60" r="47" fill="none" stroke="#d4af37" stroke-width="3" />
+  <circle cx="60" cy="60" r="36" fill="#ffffff" />
+
+  <path d="M40 62 C33 56, 30 47, 33 39" stroke="#d4af37" stroke-width="2.4" fill="none" />
+  <path d="M80 62 C87 56, 90 47, 87 39" stroke="#d4af37" stroke-width="2.4" fill="none" />
+  <path d="M38 56 L32 51" stroke="#d4af37" stroke-width="2" />
+  <path d="M82 56 L88 51" stroke="#d4af37" stroke-width="2" />
+
+  <path d="M45 70 V50 C51 48 55 49 60 53 C65 49 69 48 75 50 V70 C69 68 65 68 60 72 C55 68 51 68 45 70 Z" fill="#0b1f4d" />
+  <line x1="60" y1="53" x2="60" y2="71" stroke="#d4af37" stroke-width="1.5" />
+  <line x1="49" y1="58" x2="56" y2="57" stroke="#d4af37" stroke-width="1.5" />
+  <line x1="64" y1="57" x2="71" y2="58" stroke="#d4af37" stroke-width="1.5" />
+
+  <text x="60" y="20" text-anchor="middle" font-size="8" font-family="Georgia, serif" fill="#d4af37">MERGINGTON</text>
+  <text x="60" y="104" text-anchor="middle" font-size="8" font-family="Georgia, serif" fill="#d4af37">EST. 1894</text>
+</svg>
